@@ -1,0 +1,544 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    background-color: lightgray;
+}
+
+.navbar {
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    display: flex;           
+    flex-direction: column;    
+    justify-content: center; 
+    position: relative;
+}
+
+h4 {
+    color: blue;
+    margin: 0 0 0 130px;       
+    font-size: 25px;
+    font-style: italic; 
+    font-family: Roboto, Arial, sans-serif;
+    cursor: pointer;
+}
+
+.navbar h6 {
+    color: gray;
+    margin: 0 0 0 129px;
+    font-size: 14px; 
+    font-style: italic;
+    cursor: pointer;
+}
+.s {
+    color: gold;
+    font-weight: bold; 
+}
+#search {
+    width: 655px;  
+    height: 30px;           
+    position: absolute;
+    top: 10px;
+    left: 250px;
+    border: 0px solid #ffffff;
+    font-size: 14px;
+    border-radius: 6px;
+    padding: 5px;
+    background-color: rgb(238, 245, 253); 
+    outline: none;
+}
+#search::placeholder{
+   padding-left: 30px;
+   font-size: 15px;
+}
+.material-symbols-outlined{
+    position: absolute;
+    top:17px;
+    left: 255px;
+    color: gray;
+}
+.box{
+    color:black;
+    position: absolute;
+    left: 785px;
+    top: 2px;
+}
+.box .material-symbols-outlined {
+    color: black;
+}
+
+#user-menu{
+    border: none;
+    border-radius: 10px;          
+    background-color: #fff;     
+    font-size: 16px;
+    font-weight: 500;
+    color: #000000;                
+    cursor: pointer;
+    position: absolute;
+    left: 1070px;
+    top: 22px;
+}
+
+.box1{
+    color:black;
+    position: absolute;
+    left: 930px;
+    top: 5px;
+    cursor: pointer;
+}
+.box1 .material-symbols-outlined {
+    color: black;
+}
+#n{
+   position: absolute;
+   left:285px;
+   top: 3px;
+}
+p{
+    position: absolute;
+    left: 290px;
+    top: 4px;
+    font-size: 18px
+}
+.box2{
+    color:black;
+    position: absolute;
+    left: 1020px;
+    top: 5px;
+    cursor: pointer;
+}
+.box2 .material-symbols-outlined {
+    color: black;
+}
+
+#m{
+   position: absolute;
+   left:295px;
+   top: 3px;
+}
+.box3{
+    color:black;
+    position: absolute;
+    left: 1200px;
+    top: 5px;
+    cursor: pointer;
+}
+.box3 .material-symbols-outlined {
+    color: black;
+}
+
+.section{
+     width: 100%;
+     height: 100px;  
+}
+
+.sub{
+    width: 98%;
+    height: 130px;
+    border: 0px solid white;
+    margin: 15px;
+    background-color: white;  
+    justify-content: space-around;
+    position: relative;
+    display: flex;
+}
+.sub img{
+    width: auto;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 6px;
+}
+
+.sub p{
+    font-size: 18px;
+    margin-top: 25px;
+    margin-left: auto;
+    display: flex;
+}
+
+ .item img {
+    margin-left: -5px;
+    cursor: pointer;
+}
+
+.item p {
+   position: absolute;
+   left: 50px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+}
+ .item1 img { 
+    cursor: pointer;
+}
+
+.item1 p {
+   position: absolute;
+   left: 175px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+} 
+
+.item2 img {
+    cursor: pointer;
+}
+
+.item2 p {
+   position: absolute;
+   left: 350px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+}
+.item3 img {
+    cursor: pointer;
+}
+
+.item3 p {
+   position: absolute;
+   left: 550px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+}
+
+.item4 img {
+    cursor: pointer;
+}
+
+.item4 p {
+   position: absolute;
+   left: 690px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+}
+
+.item5 img {
+    cursor: pointer;
+}
+
+.item5 p {
+   position: absolute;
+   left: 880px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+}
+.item6 img {
+   cursor: pointer;
+}
+
+.item6 p {
+   position: absolute;
+   left: 1020px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+} 
+.item7 img {
+   cursor: pointer;
+}
+
+.item7 p {
+   position: absolute;
+   left: 1190px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+}
+.item8 img {
+   cursor: pointer;
+}
+
+.item8 p {
+   position: absolute;
+   left: 1375px;
+   top: 66px;
+   font-weight:normal;
+   font-size: 18px;
+   color: black;
+}
+
+.banner-slider {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.slide {
+  display:none; 
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: pointer;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+
+.section{
+     width: 100%;
+     height: 100px;  
+}
+.offers{
+    width: 100%;
+    height: 150px;
+}
+.offerone{
+    width: 99%;
+    height: 250px;
+    margin: 10px;
+    display: flex;
+    border: 0px solid white;
+    background-color: white;
+    position: relative;
+}
+.offerone h4{
+   color: black;
+   font-size: x-large;
+   font-style: normal;
+   margin-top: 20px;
+   margin-left: 30px;
+   opacity: 0.9;
+}
+
+.offerone img {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    left: 50px;
+    top: 55px;
+    cursor: pointer;
+    transition: transform 1.3s ease;
+}
+.offerone img:hover {
+    transform: translateY(-10px); 
+}
+
+.offerone p{
+  
+    position: absolute;
+    left: 50px;
+    top: 200px;
+    font-size: 20px;  
+}
+
+.offertwo img {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    left: 270px;
+    top: 555px;
+    cursor: pointer;
+    transition: transform 1.3s ease;
+}
+.offertwo img:hover {
+    transform: translateY(-10px); 
+}
+
+.offertwo p{
+  
+    position: absolute;
+    left: 290px;
+    top: 690px;
+    font-size: 20px;  
+}
+
+.offerthree img {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    left: 470px;
+    top: 555px;
+    cursor: pointer;
+    transition: transform 1.3s ease;
+}
+.offerthree img:hover {
+    transform: translateY(-10px); 
+}
+
+.offerthree p{
+  
+    position: absolute;
+    left: 475px;
+    top: 690px;
+    font-size: 20px;  
+}
+
+.offerfive img{
+    height: 150px;
+    width: 100px;
+    position: absolute;
+    left: 895px;
+    top: 555px;
+    cursor: pointer;
+    transition: transform 1.3s ease;
+}
+.offerfive img:hover {
+    transform: translateY(-10px);
+}
+.offerfive p{
+    position: absolute;
+    left: 895px;
+    top: 690px;
+    font-size: 20px;  
+}
+
+.offersix img{
+    height: 150px;
+    width: 100px;
+    position: absolute;
+    left: 1075px;
+    top: 555px;
+    cursor: pointer;
+    transition: transform 1.3s ease;
+}
+.offersix img:hover {
+    transform: translateY(-10px);
+}
+.offersix p{
+    position: absolute;
+    left: 1065px;
+    top: 690px;
+    font-size: 20px;  
+}
+
+.offerfour p{
+    position: absolute;
+    left: 675px;
+    top: 690px;
+    font-size: 20px;  
+}
+.offerfour .img-one {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    left: 670px;
+    top: 555px;
+    cursor: pointer;
+    transition: transform 1.3s ease;
+}
+.offerfour .img-one:hover {
+    transform: translateY(-10px);
+}
+.offerfour .img-two {
+    width: 250px;
+    height: 350px;
+    position: absolute;
+    left: 1150px;
+    top: 540px;
+    z-index: 1;
+}
+
+
+.down-detail{
+    width: 100%;
+    height: 550px;
+    background-color: rgb(237, 235, 235);
+}
+
+.down-detail .down-img img{
+    width: 450px;
+    height:250px;
+    margin-top: 200px;
+    margin-left: 20px;
+    cursor: pointer;
+    flex-wrap: wrap;
+}
+
+.new-section{
+    width: 100%;
+    height: 350px;
+    margin-top: 100px;
+    /* background-color: aqua; */
+    border: 0px solid #ffffff;
+}
+.new-detail{
+    width: 98%;
+    height: 130px;
+    border: 0px solid white;
+    margin: 15px;
+    background-color: rgb(255, 255, 255);  
+    position: relative;
+    flex-wrap: wrap;      
+}
+ .new-detail h3{
+    font-size: 28px;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+ .new-detail img{
+    gap: 5px;
+    margin-top: 30px;
+    margin-left: 80px;
+    cursor: pointer;
+}
+ .new-detail p{
+    font-size: 20px;
+    font-style: normal;
+    font-family: sans-serif;
+}
+
+.new-detail .one{
+  position: absolute;
+  top: 320px;
+  left: 130px;
+}
+.new-detail .two{
+  position: absolute;
+  top: 320px;
+  left: 420px;
+}
+.new-detail .three{
+  position: absolute;
+  top: 320px;
+  left: 690px;
+}
+.new-detail .four{
+  position: absolute;
+  top: 320px;
+  left: 890px;
+}
+.new-detail .five{
+  position: absolute;
+  top: 320px;
+  left: 1250px;
+}
+
